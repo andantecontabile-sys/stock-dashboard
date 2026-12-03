@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03 18:47",
-  "trading_day": "交易日 12/03",
+  "generated_at": "2026-12-04 05:16",
+  "trading_day": "交易日 12/04",
   "trigger_endpoint": "/api/update",
   "sources": [
     {
@@ -125,7 +125,7 @@
       "market": "TWSE",
       "price": 374.0,
       "change": -3.36,
-      "price_date": "12/03",
+      "price_date": "12/04",
       "price_source": "TWSE OpenAPI",
       "theses": [
         {
@@ -231,7 +231,7 @@
       "market": "TWSE",
       "price": 1125.0,
       "change": -3.43,
-      "price_date": "12/03",
+      "price_date": "12/04",
       "price_source": "TWSE OpenAPI",
       "theses": [
         {
@@ -317,9 +317,9 @@
       "ticker": "MU",
       "name": "美光",
       "market": "US",
-      "price": 719.51,
-      "change": 4.21,
-      "price_date": "12/03",
+      "price": 761.1,
+      "change": 4.04,
+      "price_date": "12/04",
       "price_source": "Yahoo Finance",
       "theses": [
         {
@@ -407,9 +407,9 @@
       "ticker": "AMD",
       "name": "AMD",
       "market": "US",
-      "price": 457.75,
-      "change": 7.01,
-      "price_date": "12/03",
+      "price": 490.43,
+      "change": 5.76,
+      "price_date": "12/04",
       "price_source": "Yahoo Finance",
       "theses": [
         {
@@ -498,9 +498,9 @@
       "ticker": "COHR",
       "name": "Coherent",
       "market": "US",
-      "price": 260.64,
-      "change": 7.42,
-      "price_date": "12/03",
+      "price": 270.04,
+      "change": 1.57,
+      "price_date": "12/04",
       "price_source": "Yahoo Finance",
       "theses": [
         {

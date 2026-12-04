@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 05:16",
+  "generated_at": "2026-12-04 18:53",
   "trading_day": "交易日 12/04",
   "trigger_endpoint": "/api/update",
   "sources": [
@@ -123,8 +123,8 @@
       "ticker": "2327",
       "name": "國巨",
       "market": "TWSE",
-      "price": 374.0,
-      "change": -3.36,
+      "price": 399.5,
+      "change": 6.82,
       "price_date": "12/04",
       "price_source": "TWSE OpenAPI",
       "theses": [
@@ -229,8 +229,8 @@
       "ticker": "2308",
       "name": "台達電",
       "market": "TWSE",
-      "price": 1125.0,
-      "change": -3.43,
+      "price": 1235.0,
+      "change": 9.78,
       "price_date": "12/04",
       "price_source": "TWSE OpenAPI",
       "theses": [

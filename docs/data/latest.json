@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 03:12",
+  "generated_at": "2026-12-17 09:59",
   "trading_day": "交易日 12/17",
   "trigger_endpoint": "/api/update",
   "sources": [
@@ -77,7 +77,7 @@
           "market": "US"
         }
       ],
-      "themes": "最新自動擷取主題: 股癌EP718 —— 學習筆記 (Fri, 04 Dec 2026) | 股癌EP717 —— 學習筆記 (Fri, 27 Nov 2026)"
+      "themes": "最新自動擷取主題: 股癌EP722 —— 學習筆記 (Mon, 14 Dec 2026) | 股癌EP718 —— 學習筆記 (Fri, 04 Dec 2026)"
     },
     {
       "name": "游庭皓的財經號角",
@@ -123,8 +123,8 @@
       "ticker": "2327",
       "name": "國巨",
       "market": "TWSE",
-      "price": 330.0,
-      "change": 1.85,
+      "price": 336.5,
+      "change": 1.97,
       "price_date": "12/17",
       "price_source": "TWSE OpenAPI",
       "theses": [
@@ -229,8 +229,8 @@
       "ticker": "2308",
       "name": "台達電",
       "market": "TWSE",
-      "price": 919.0,
-      "change": -2.23,
+      "price": 971.0,
+      "change": 5.66,
       "price_date": "12/17",
       "price_source": "TWSE OpenAPI",
       "theses": [
@@ -317,8 +317,8 @@
       "ticker": "MU",
       "name": "美光",
       "market": "US",
-      "price": 802.5,
-      "change": 8.5,
+      "price": 801.79,
+      "change": 8.4,
       "price_date": "12/17",
       "price_source": "Yahoo Finance",
       "theses": [
@@ -407,8 +407,8 @@
       "ticker": "AMD",
       "name": "AMD",
       "market": "US",
-      "price": 453.83,
-      "change": 11.1,
+      "price": 454.45,
+      "change": 11.25,
       "price_date": "12/17",
       "price_source": "Yahoo Finance",
       "theses": [
@@ -498,8 +498,8 @@
       "ticker": "COHR",
       "name": "Coherent",
       "market": "US",
-      "price": 259.14,
-      "change": 2.78,
+      "price": 258.98,
+      "change": 2.72,
       "price_date": "12/17",
       "price_source": "Yahoo Finance",
       "theses": [

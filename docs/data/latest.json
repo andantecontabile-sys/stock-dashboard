@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 09:59",
+  "generated_at": "2026-12-17 23:28",
   "trading_day": "交易日 12/17",
   "trigger_endpoint": "/api/update",
   "sources": [
@@ -317,8 +317,8 @@
       "ticker": "MU",
       "name": "美光",
       "market": "US",
-      "price": 801.79,
-      "change": 8.4,
+      "price": 829.0,
+      "change": 11.54,
       "price_date": "12/17",
       "price_source": "Yahoo Finance",
       "theses": [
@@ -407,8 +407,8 @@
       "ticker": "AMD",
       "name": "AMD",
       "market": "US",
-      "price": 454.45,
-      "change": 11.25,
+      "price": 487.91,
+      "change": 17.35,
       "price_date": "12/17",
       "price_source": "Yahoo Finance",
       "theses": [
@@ -498,8 +498,8 @@
       "ticker": "COHR",
       "name": "Coherent",
       "market": "US",
-      "price": 258.98,
-      "change": 2.72,
+      "price": 278.14,
+      "change": 10.73,
       "price_date": "12/17",
       "price_source": "Yahoo Finance",
       "theses": [

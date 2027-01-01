@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 10:20",
-  "trading_day": "交易日 01/01",
+  "generated_at": "2027-01-02 00:58",
+  "trading_day": "交易日 01/02",
   "trigger_endpoint": "/api/update",
   "sources": [
     {
@@ -125,7 +125,7 @@
       "market": "TWSE",
       "price": 334.0,
       "change": -1.33,
-      "price_date": "01/01",
+      "price_date": "01/02",
       "price_source": "TWSE OpenAPI",
       "theses": [
         {
@@ -231,7 +231,7 @@
       "market": "TWSE",
       "price": 1115.0,
       "change": 2.29,
-      "price_date": "01/01",
+      "price_date": "01/02",
       "price_source": "TWSE OpenAPI",
       "theses": [
         {
@@ -319,7 +319,7 @@
       "market": "US",
       "price": 680.03,
       "change": -4.54,
-      "price_date": "01/01",
+      "price_date": "01/02",
       "price_source": "Yahoo Finance",
       "theses": [
         {
@@ -409,7 +409,7 @@
       "market": "US",
       "price": 466.37,
       "change": -2.22,
-      "price_date": "01/01",
+      "price_date": "01/02",
       "price_source": "Yahoo Finance",
       "theses": [
         {
@@ -500,7 +500,7 @@
       "market": "US",
       "price": 239.46,
       "change": -3.52,
-      "price_date": "01/01",
+      "price_date": "01/02",
       "price_source": "Yahoo Finance",
       "theses": [
         {
